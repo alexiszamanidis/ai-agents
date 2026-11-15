@@ -36,3 +36,6 @@ Each skill folder contains a `SKILL.md` prompt definition that captures the beha
 ## Useful links
 
 -   [agent-rules-books](https://github.com/ciembor/agent-rules-books/)
+-   [pstack](https://github.com/cursor/plugins/tree/main/pstack)
+-   [mattpocock/skills](https://github.com/mattpocock/skills)
+-   [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
