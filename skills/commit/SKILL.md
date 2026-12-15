@@ -19,7 +19,8 @@ Only commit when the user explicitly asks.
     - Ticket branch: `[ticket-symbol]-[ticket-number]: concise imperative summary`
     - Non-ticket branch: `type(scope): short summary`
 4. Show the branch, files to stage, and the proposed message. Wait for approval unless the user already asked to commit.
-5. Stage only relevant paths and commit with a HEREDOC. Run `git status` after.
+5. Stage only relevant paths and commit with a HEREDOC. The message is only the chosen summary. Do not append `Co-authored-by` or any other agent trailer.
+6. Run `git status` after.
 
 ## Safety
 
