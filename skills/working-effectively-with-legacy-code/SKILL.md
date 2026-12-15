@@ -1,3 +1,10 @@
+---
+name: working-effectively-with-legacy-code
+description: Apply Michael Feathers-inspired legacy code rules when changing code with unclear behavior, weak or missing tests, hidden dependencies, or blocked local feedback.
+license: MIT
+disable-model-invocation: true
+---
+
 # OBEY Working Effectively with Legacy Code by Michael Feathers
 
 ## When to use
